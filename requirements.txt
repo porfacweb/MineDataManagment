@@ -1,0 +1,19 @@
+# =====================================================
+# MineDataManagment - RunTime Requirements (Linux)
+# =====================================================
+# Install:
+#   pip install -r requirements.txt
+#
+# System packages (Debian/Ubuntu):
+#   sudo apt install -y python3 python3-pip python3-tk \
+#       libpq-dev mosquitto postgresql
+#
+# Notes:
+#   - python3-tk  : needed by main.py and Log_Viewer.py (tkinter)
+#   - psycopg2-binary : pre-built, no compiler needed
+#   - mosquitto   : MQTT broker (run: systemctl start mosquitto)
+#   - postgresql  : database server (create database 'mine')
+# =====================================================
+
+paho-mqtt==2.1.0
+psycopg2-binary==2.9.12

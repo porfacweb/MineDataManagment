@@ -1,0 +1,22 @@
+[Unit]
+Description=Mine ECU/GPS ingestion watcher
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# OLD: User=root  -> پایتونِ root پکیج‌هایی را که با حساب کاربری نصب شده‌اند نمی‌بیند
+#      (No module named paho) و موتور بلافاصله می‌میرد.
+# NEW: با حساب کاربری خود کاربر اجرا می‌شود تا همان محیط پایتون را ببیند.
+User=__USER__
+WorkingDirectory=__PROJECT_ROOT__/Linux
+Environment=MINE_LOGS=__LOG_DIR__
+ExecStart=__INGEST__ watch
+Restart=always
+RestartSec=3
+# OLD: StandardOutput=append:__LOG_DIR__/service.log
+#      روی systemd های قدیمی (کمتر از ۲۴۰) این خط باعث می‌شد سرویس بالا نیاید.
+# NEW: خروجی در journal سیستم می‌رود و با journalctl دیده می‌شود.
+
+[Install]
+WantedBy=multi-user.target

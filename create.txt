@@ -1,0 +1,13 @@
+------------------gui--------------------
+cd /d C:\inetpub\wwwroot\MineDataManagment\service
+..\.venv\Scripts\pyinstaller --onefile --noconsole --add-data "config.json;." main.py
+--service
+cd /d C:\inetpub\wwwroot\MineDataManagment\service
+build_service.cmd
+
+
+(نیازی به Administrator ندارد) یا سه دستور جداگانه:
+
+..\.venv\Scripts\pyinstaller --onefile --console --name backendService backendService.py
+..\.venv\Scripts\pyinstaller --onefile --console --name mainService mainService.py
+..\.venv\Scripts\pyinstaller --onefile --no-console --name Log_Viewer ..\gui\Log_Viewer.py

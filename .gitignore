@@ -1,0 +1,36 @@
+# --- Logs & Runtime State ---
+logs/
+**/logs/
+*.log
+*.pid
+*.lock
+*.req
+*.lasterr
+disabled.flag
+hold-*
+status.txt
+.wake
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# --- PyInstaller Temp Build ---
+build/
+**/build/
+
+# --- Backups & Temp Files ---
+*.bak
+*.bak*
+*.tmp
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

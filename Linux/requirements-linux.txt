@@ -1,0 +1,4 @@
+# Python packages needed on Linux (Windows has them already)
+# install:  python3 -m pip install -r Linux/requirements-linux.txt
+paho-mqtt>=1.6
+psycopg2-binary>=2.9

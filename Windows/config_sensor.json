@@ -1,0 +1,11 @@
+{
+    "mqtt_broker": "2.186.118.57",
+    "mqtt_port": "1883",
+    "mqtt_type": "sensor",
+    "db_host": "192.168.0.50",
+    "db_name": "mine",
+    "db_user": "postgres",
+    "db_pass": "66@Mehr$999",
+    "socket_port": "9999",
+    "socket_ports": "9999,9998"
+}
